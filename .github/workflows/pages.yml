@@ -1,0 +1,37 @@
+name: Publish build artifact
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: signoff-desk-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: node tests/run.mjs
+      - run: npm run build
+      # The console keeps a server route for the operator watch list, so the
+      # deliverable is a production build for a Node host rather than a static
+      # directory. See docs/DEPLOYMENT.md for hosting notes.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signoff-desk-production
+          path: .next
+          retention-days: 7

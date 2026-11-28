@@ -1,0 +1,45 @@
+{
+  "network": "<network-slug>",
+  "chainId": 0,
+  "version": "signoffdesk.v1.0.consensus-signoff",
+  "address": "<0x-deployed-contract-address>",
+  "status": "FINALIZED",
+  "sourcePath": "contracts/signoff_escrow.py",
+  "runner": "genvm-0.4",
+  "deployedAt": "<iso-8601-utc>",
+  "deployedBy": "<deployer-0x-address>",
+  "versionReadback": "signoffdesk.v1.0.consensus-signoff",
+  "deployedSourceMatch": {
+    "verified": true,
+    "normalization": "CRLF to LF; terminal newlines ignored",
+    "sha256": "<sha256-of-normalized-source>"
+  },
+  "fundedWorkflowVerified": false,
+  "liveTask": {
+    "id": "<task_id>",
+    "depositWei": "<canonical-decimal-wei>",
+    "stateReadback": "settled",
+    "create": "<0x-tx-hash>",
+    "accept": "<0x-tx-hash>",
+    "deliver": "<0x-tx-hash>",
+    "assess": "<0x-tx-hash>",
+    "assessment": { "criteria": [], "decision": "pass" },
+    "challengeDeadline": 0,
+    "finalize": "<0x-tx-hash>",
+    "settlement": { "amountWei": "0", "reason": "", "time": 0 },
+    "payout": {
+      "verified": false,
+      "transaction": "<0x-tx-hash>",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "beforeWei": "0",
+      "afterWei": "0",
+      "deltaWei": "0",
+      "creditAfterWei": "0",
+      "observedAt": "<iso-8601-utc>",
+      "feePayerIsRecipient": false
+    },
+    "verifiedFinalizedSteps": []
+  },
+  "notes": "<why this deployment exists and what has been proven on it>"
+}

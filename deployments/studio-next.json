@@ -1,0 +1,22 @@
+{
+  "network": "studio-next",
+  "chainId": 61997,
+  "version": "signoffdesk.v1.0.consensus-signoff",
+  "address": "0xF417dA2E88FB5Ebe590889Ad970eFC602c1eea05",
+  "status": "FINALIZED",
+  "sourcePath": "contracts/signoff_escrow.py",
+  "runner": "genvm-0.4",
+  "rpcUrl": "https://studio-next.genlayer.com/api",
+  "explorerUrl": "https://explorer-studio-next.genlayer.com",
+  "deployedAt": "",
+  "deployedBy": "",
+  "versionReadback": "signoffdesk.v1.0.consensus-signoff",
+  "deployedSourceMatch": {
+    "verified": true,
+    "normalization": "CRLF to LF; terminal newlines ignored",
+    "sha256": "d33573fcf82e1b646c93dcd53d4046e351a3a5bd1d74d13ff6797bfb8d685ea4"
+  },
+  "fundedWorkflowVerified": false,
+  "liveTask": null,
+  "notes": "Source deployed and read back from finalized state. The source match was checked against gen_getContractCode after normalising CRLF to LF and ignoring terminal newlines. deployedAt and deployedBy stay empty until they are copied from the explorer; fundedWorkflowVerified stays false until docs/LIVE_TESTING.md completes on this address."
+}

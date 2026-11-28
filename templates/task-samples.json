@@ -1,0 +1,56 @@
+{
+  "samples": [
+    {
+      "id": "launch-risk-review",
+      "title": "Launch risk review",
+      "summary": "A short written risk review for a release that is about to go out.",
+      "depositGen": "0.01",
+      "deadlineHours": 24,
+      "criteria": [
+        "Names three concrete risks that could block the launch",
+        "Assigns a single owner to each risk",
+        "States one mitigation for each risk",
+        "Keeps every claim inside the text itself, with no external links"
+      ]
+    },
+    {
+      "id": "source-audit",
+      "title": "Source audit",
+      "summary": "An audit of a supplied draft that separates what is written from what is missing.",
+      "depositGen": "0.02",
+      "deadlineHours": 48,
+      "criteria": [
+        "Summarises the supplied text without adding new claims",
+        "Flags every statement that is not supported by the text",
+        "Lists the gaps that need a human decision",
+        "Uses the same section order as the supplied text"
+      ]
+    },
+    {
+      "id": "release-notes",
+      "title": "Release notes",
+      "summary": "Audience-facing release notes written from a list of raw changes.",
+      "depositGen": "0.01",
+      "deadlineHours": 12,
+      "criteria": [
+        "Groups the changes by the audience that cares about them",
+        "Calls out every breaking change explicitly",
+        "States the upgrade path for each breaking change",
+        "Keeps each entry to one or two sentences"
+      ]
+    },
+    {
+      "id": "handover-brief",
+      "title": "Handover brief",
+      "summary": "A handover note that lets the next owner continue without a call.",
+      "depositGen": "0.05",
+      "deadlineHours": 72,
+      "criteria": [
+        "States what is finished and what is still open",
+        "Names the place where each open item is tracked",
+        "Records the decisions already taken and why",
+        "Gives the first three actions for the next owner"
+      ]
+    }
+  ]
+}

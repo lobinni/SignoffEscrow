@@ -1,0 +1,9 @@
+{
+  "network": "<network-slug>",
+  "contract": "<0x-address-of-the-current-deployment>",
+  "worker": "<0x-address-of-the-named-worker>",
+  "depositGen": "<decimal-between-0-and-1>",
+  "deliveryDeadlineSeconds": "<integer-between-300-and-2592000>",
+  "criteriaFile": "templates/criteria.template.json",
+  "notes": "<what the buyer and worker agreed before funding>"
+}
